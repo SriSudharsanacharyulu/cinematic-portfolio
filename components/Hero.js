@@ -9,6 +9,9 @@ const Hero = () => {
         <h1 className={styles.title}>Cinematic Portfolio</h1>
         <p className={styles.subtitle}>Frames That Speak Beyond Words</p>
         <p className={styles.signature}>Clicks by The Darshan</p>
+        
+
+         <p className={styles.note}>Open in desktop for better experience</p>
       </div>
     </section>
   );
