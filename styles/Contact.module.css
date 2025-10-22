@@ -1,0 +1,48 @@
+.contact {
+  background: radial-gradient(circle at top, #1a001f 0%, #0b0013 100%);
+  text-align: center;
+  padding: 5rem 2rem;
+  color: #e0d3ff;
+}
+
+.heading {
+  font-family: "Cinzel Decorative", serif;
+  font-size: 2rem;
+  color: #cbb4ff;
+  margin-bottom: 1rem;
+}
+
+.subtext {
+  color: #bda3ff;
+  font-size: 1.1rem;
+  margin-bottom: 2.5rem;
+}
+
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.icon {
+  width: 32px;
+  height: 32px;
+  color: #cbb4ff;
+  transition: transform 0.3s ease, color 0.3s ease;
+  cursor: pointer;
+}
+
+.icon:hover {
+  transform: scale(1.2);
+  color: #ffffff;
+}
+.disclaimer {
+  margin-top: 3rem;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.6);
+  font-style: italic;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.5;
+}

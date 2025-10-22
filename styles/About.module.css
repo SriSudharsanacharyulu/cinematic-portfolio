@@ -1,0 +1,27 @@
+.about {
+  background: linear-gradient(180deg, #0b0013 0%, #1a001f 100%);
+  color: #e5dbff;
+  padding: 6rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  max-width: 800px;
+  text-align: center;
+}
+
+.heading {
+  font-family: "Cinzel Decorative", serif;
+  font-size: 2.2rem;
+  color: #cbb4ff;
+  margin-bottom: 1.5rem;
+}
+
+.text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #d6caff;
+  margin-bottom: 1rem;
+}

@@ -1,0 +1,26 @@
+.footer {
+  background: linear-gradient(180deg, #100018, #1a001f);
+  color: #d0c3ff;
+  text-align: center;
+  padding: 2.5rem 1rem; /* more breathing space */
+  font-family: "Poppins", sans-serif;
+  border-top: 1px solid rgba(208, 195, 255, 0.2);
+}
+
+.footer p {
+  font-size: 1rem;
+  margin: 0.75rem 0; /* space between lines */
+  opacity: 0.85;
+  letter-spacing: 0.5px;
+  line-height: 1.6;
+}
+
+.footer p strong {
+  color: #b38bff;
+}
+
+/* optional subtle hover or animation */
+.footer:hover {
+  background: linear-gradient(180deg, #120020, #1c0028);
+  transition: background 0.6s ease;
+}

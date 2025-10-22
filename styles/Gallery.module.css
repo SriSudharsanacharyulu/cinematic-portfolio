@@ -1,0 +1,138 @@
+.gallerySection {
+  padding: 4rem 2rem;
+  background: linear-gradient(180deg, #000, #1a001f);
+  color: #fff;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.heading {
+  font-family: "Cinzel Decorative", serif;
+  font-size: 2.5rem;
+  color: #c7a4ff;
+  margin-bottom: 3rem;
+  text-shadow: 0 0 15px rgba(199, 164, 255, 0.6);
+}
+
+.galleryGrid {
+  column-count: 3; /* number of columns */
+  column-gap: 1.5rem;
+  padding: 1rem;
+}
+
+@media (max-width: 1024px) {
+  .galleryGrid {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .galleryGrid {
+    column-count: 1;
+  }
+}
+
+.imageContainer {
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(168, 110, 255, 0.2);
+  transition: transform 0.4s ease;
+}
+
+.imageContainer img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  transition: transform 0.4s ease;
+}
+
+.imageContainer:hover img {
+  transform: scale(1.05);
+}
+
+.imageContainer:hover {
+  box-shadow: 0 0 25px rgba(199, 164, 255, 0.4);
+}
+.filterBar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.filterButton {
+  background: transparent;
+  border: 1px solid #c7a4ff;
+  color: #c7a4ff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.filterButton:hover {
+  background: #c7a4ff22;
+}
+
+.active {
+  background: #c7a4ff;
+  color: #1a001f;
+}
+/* Lightbox Overlay */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  cursor: zoom-out;
+  backdrop-filter: blur(6px);
+  animation: fadeIn 0.3s ease;
+}
+
+/* Lightbox Image */
+.lightboxContent img {
+  max-width: 90%;
+  max-height: 85vh;
+  border-radius: 18px;
+  box-shadow: 0 0 40px rgba(255, 215, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.lightboxContent img:hover {
+  transform: scale(1.02);
+}
+
+/* Close Button */
+.closeBtn {
+  position: absolute;
+  top: 25px;
+  right: 35px;
+  font-size: 2rem;
+  color: gold;
+  cursor: pointer;
+  font-weight: bold;
+  text-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+  transition: color 0.3s ease;
+}
+
+.closeBtn:hover {
+  color: #ffdd55;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
