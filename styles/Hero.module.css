@@ -215,5 +215,13 @@
   font-style: italic;
   text-align: center;
   letter-spacing: 0.5px;
+  display: none; /* hidden by default */
+}
+
+/* Show only on screens smaller than 768px */
+@media (max-width: 768px) {
+  .note {
+    display: block;
+  }
 }
 
